@@ -1,0 +1,10 @@
+.DS_Store
+.next
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+package-lock.json

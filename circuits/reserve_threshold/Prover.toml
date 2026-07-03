@@ -1,0 +1,9 @@
+# Sample values for a happy-path witness.
+balance = "120"
+salt = "7"
+transfer_id = "1"
+required_amount = "50"
+
+# `balance_commitment` is left unset on purpose.
+# Noir solves it as a public value from the Poseidon2 constraint.
+balance_commitment = "11213127909054909210299446431806185824787708901970770290181800048563728355850"
